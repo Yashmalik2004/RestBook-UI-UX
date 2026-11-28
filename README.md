@@ -94,7 +94,7 @@ The prototype was evaluated with real participants using a think-aloud protocol 
 
 ## 👤 Author
 
-Prepared as a semester project for **SE 214L – Human Computer Interaction Lab**, Department of Software Engineering, Air University.
+@Yashmalik2004
 
 ## 📄 License
 
