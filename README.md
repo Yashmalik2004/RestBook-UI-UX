@@ -83,9 +83,6 @@ All 22 screens are available in [`assets/screenshots`](assets/screenshots).
     └── screenshots/                   # 22 high-fidelity Figma prototype screens
 ```
 
-## 🧪 Usability Evaluation
-
-The prototype was evaluated with real participants using a think-aloud protocol and task-based testing, followed by a System Usability Scale (SUS) questionnaire. Identified usability issues and design improvement recommendations are documented in full in the [project report](docs/HCI-Project-Report.docx).
 
 ## 🧰 Tools Used
 
